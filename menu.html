@@ -284,6 +284,7 @@ html.bar-hidden .chips{top:10px}
 .mi .mt{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
 .mi .mt b,.mi .mv b{font-weight:600;white-space:nowrap;color:var(--cherry)}.cat.dk .mi .mt b,.cat.dk .mi .mv b{color:var(--oat)}
 .mi .mv{display:flex;justify-content:space-between;gap:16px;font-size:14px;line-height:1.5;margin-top:6px}
+.mi .mv h4{margin:0;font:inherit;font-weight:600}
 .mi .opt{font-style:italic;opacity:.75;margin-top:6px}
 .msg{break-inside:avoid;margin-bottom:26px}
 .msub{font:400 22px/1.1 Queso,sans-serif;text-transform:uppercase;color:var(--cherry);margin:30px 0 4px;padding-bottom:10px;border-bottom:2px solid currentColor}
@@ -332,15 +333,16 @@ html.bar-hidden .chips{top:10px}
   <p class="script">settle in</p><h2 class="feature">All day dining</h2>
   <div class="mcols"><div class="msg" id="breakfast"><h3 class="msub">Breakfasts</h3><div class="mi"><div class="mt"><strong>Granola bowl</strong><b>78</b></div><small>Greek Yoghurt, Granola, Strawberries, Blueberries, Kiwi, Honey, Lemon</small></div>
 <div class="mi"><div class="mt"><strong>Breakfast sandwiches</strong></div><div class="mv"><span>2 Fried Eggs on Ciabatta</span><b>55</b></div><div class="mv"><span>Sausage or Bacon with a Fried Egg, served on Ciabatta</span><b>78</b></div></div>
-<div class="mi"><div class="mt"><strong>Avo-smash</strong></div><div class="mv"><span>Toasted Sourdough, Avocado Smash &amp; a drizzle of Chilli Oil</span><b>78</b></div><div class="mv"><span>Served with 2 Poached Eggs</span><b>98</b></div><div class="mv"><span>Served with 2 Poached Eggs &amp; Smoked Salmon</span><b>138</b></div></div>
+<div class="mi"><div class="mt"><strong>Avo-smash</strong></div><div class="mv"><span>Toasted Sourdough, Avocado Smash &amp; a drizzle of Chilli Oil</span><b>78</b></div><div class="mv"><span>Served with 2 Poached Eggs</span><b>108</b></div><div class="mv"><span>Served with 2 Poached Eggs &amp; Smoked Salmon</span><b>138</b></div></div>
 <div class="mi"><em>Signature</em><div class="mt"><strong>Sam's big breakfast</strong><b>158</b></div><small>English Sausage, 2 Bacon, 2 Eggs, Grilled Tomatoes, Spinach, Mushrooms, Baked Beans, Hash Brown &amp; Sourdough Toast</small><small class="opt">Add Avocado +20</small></div>
 <div class="mi"><div class="mt"><strong>Smoked salmon breakfast</strong><b>158</b></div><small>Smoked Salmon, 2 Eggs, Spinach, Grilled Tomatoes, Mushrooms, Avocado &amp; Sourdough Toast</small></div>
 </div>
-<div class="msg"><h3 class="msub">Asian flavours</h3><div class="mi"><div class="mt"><strong>Pork sisig*</strong><b>98</b></div></div>
-<div class="mi"><div class="mt"><strong>Deep-fried pork*</strong><b>98</b></div></div>
-<div class="mi"><div class="mt"><strong>Grilled chicken satay*</strong><b>98</b></div></div>
-<div class="mi"><div class="mt"><strong>Sam's chicken / veggie curry*</strong><b>118</b></div><small class="opt">*Served with rice and fried egg</small></div>
-<div class="mi"><div class="mt"><strong>Pancit canton</strong><b>138</b></div><small>Choose one: Veggie | Chicken | Pork</small></div>
+<div class="msg"><h3 class="msub">Asian flavours</h3><div class="mi"><div class="mt"><strong>Pork sisig with rice &amp; egg</strong><b>98</b></div></div>
+<div class="mi"><div class="mt"><strong>Crispy pork with rice &amp; egg</strong><b>98</b></div></div>
+<div class="mi"><div class="mt"><strong>Grilled chicken satay with rice &amp; egg</strong><b>98</b></div></div>
+<div class="mi"><div class="mt"><strong>Veggie curry with rice &amp; egg</strong><b>98</b></div></div>
+<div class="mi"><div class="mt"><strong>Sam’s chicken curry with rice</strong><b>108</b></div></div>
+<div class="mi"><div class="mt"><strong>Pancit canton</strong><b>108</b></div><small>Choose one: Veggie | Chicken | Pork</small></div>
 </div>
 <div class="msg"><h3 class="msub">Salads &amp; bowls</h3><div class="mi"><div class="mt"><strong>Vietnamese salad</strong><b>98</b></div><small>Choose one: Chicken | Fish | Tempeh | Tofu | Spring Rolls</small><small>Includes: Cold Vermicelli Noodles, Pickled Radish &amp; Carrots, Cucumber, Red Cabbage, Bean Sprouts, Edamame, Mixed Herbs, Peanuts, Dried Shallots, with Fish Sauce Dressing</small></div>
 <div class="mi"><div class="mt"><strong>Cauli rice bowl</strong><b>108</b></div><small>Choose one: Chicken | Prawn | Smoked Salmon | Steak | Tempeh | Tofu</small><small>Choose your dressing: Mint Yoghurt | Honey Mustard | Lemon Citronette | Balsamic Vinaigrette</small><small>Includes: Lettuce, Edamame, Beetroot, Pickled Radish &amp; Carrots, Cucumber, Mushrooms, Broccoli</small></div>
@@ -360,8 +362,8 @@ html.bar-hidden .chips{top:10px}
 <div class="mi"><div class="mt"><strong>Steak, egg &amp; chips</strong><b>198</b></div><small>200g Steak, 2 Fried Eggs &amp; French Fries</small></div>
 <div class="mi"><div class="mt"><strong>Australian grass-fed rib-eye or sirloin steak</strong><b>388</b></div><small>300g Steak, Grilled Seasonal Vegetables &amp; French Fries</small><small class="opt">(Choose Chimichurri, Horseradish or Green Peppercorn Sauce)</small></div>
 </div>
-<div class="msg"><h3 class="msub">Burgers</h3><div class="mi"><div class="mt"><strong>Wagyu beef burger</strong><b>148</b></div><small>Cheese, Red Onion, Tomato, Lettuce &amp; Mayo, served with French Fries</small><small class="opt">Add Bacon +20</small></div>
-<div class="mi"><div class="mt"><strong>Chicken burger</strong><b>138</b></div><small>Cheese, Red Onion, Tomato, Lettuce, Herbs &amp; Spices, Spicy Mayo, served with French Fries</small><small class="opt">Add Bacon +20</small></div>
+<div class="msg"><h3 class="msub">Burgers</h3><div class="mi"><div class="mt"><strong>Wagyu beef burger</strong><b>158</b></div><small>Cheese, Red Onion, Tomato, Lettuce &amp; Mayo, served with French Fries</small><small class="opt">Add Bacon +20</small></div>
+<div class="mi"><div class="mt"><strong>Chicken burger</strong><b>148</b></div><small>Cheese, Red Onion, Tomato, Lettuce, Herbs &amp; Spices, Spicy Mayo, served with French Fries</small><small class="opt">Add Bacon +20</small></div>
 </div>
 <div class="msg"><h3 class="msub">Pasta</h3><div class="mi"><div class="mt"><strong>Penne arrabbiata</strong><b>108</b></div><small class="opt">Add Chicken +20</small></div>
 <div class="mi"><div class="mt"><strong>Creamy carbonara</strong><b>118</b></div></div>
@@ -382,11 +384,16 @@ html.bar-hidden .chips{top:10px}
   <div class="mcols"><div class="msg"><div class="mi"><em>Set A</em><div class="mt"><strong>Rice paper rolls (3 pcs)</strong><b>138</b></div><small>Prawn | Chicken | Fish | Tofu | Tempeh | Avocado</small></div>
 </div><div class="msg"><div class="mi"><em>Set B</em><div class="mt"><strong>Sandwiches</strong><b>138</b></div><small>BLT | Chicken Satay | Smoked Salmon &amp; Cream Cheese</small></div>
 </div><div class="msg"><div class="mi"><em>Set C</em><div class="mt"><strong>Bánh mì</strong><b>138</b></div><small>Cold Cuts | Pork &amp; Pâté | Chicken | Fish | Tofu | Tempeh | Avocado</small></div>
-</div><div class="msg"><div class="mi"><em>Set D</em><div class="mt"><strong>Asian flavours</strong></div><div class="mv"><span>Mains with Rice &amp; Fried Eggs: Pork Sisig | Crispy Pork | Grilled Chicken Satay | Veggie Curry</span><b>138</b></div><div class="mv"><span>Pancit Canton: Veggies | Chicken | Pork</span><b>138</b></div><div class="mv"><span>Chicken Curry with Rice</span><b>158</b></div></div>
+</div><div class="msg"><div class="mi"><em>Set D</em><div class="mt"><strong>Asian flavours</strong></div><div class="mv"><h4>Mains with rice and fried eggs</h4><b>138</b></div>
+<small>Choose one: Pork sisig, crispy pork, grilled chicken satay or veggie curry.</small>
+<small>Served with rice &amp; egg.</small>
+<div class="mv"><span>Pancit canton</span><b>138</b></div>
+<small>Choose one: Veggie, chicken or pork.</small>
+<div class="mv"><span>Chicken curry with rice</span><b>158</b></div></div>
 </div><div class="msg"><div class="mi"><em>Set E</em><div class="mt"><strong>Vietnamese salad</strong><b>138</b></div><small>Choose one: Chicken | Fish | Tempeh | Tofu | Spring Rolls</small><small>Cold Vermicelli Noodles, Pickled Radish &amp; Carrots, Cucumber, Red Cabbage, Bean Sprouts, Edamame, Mixed Herbs, Peanuts, Dried Shallots, with Fish Sauce Dressing</small></div>
 </div><div class="msg"><div class="mi"><em>Set F</em><div class="mt"><strong>Pasta of the day</strong><b>138</b></div></div>
-</div><div class="msg"><div class="mi"><em>Set G</em><div class="mt"><strong>Wagyu beef burger with French fries</strong><b>178</b></div></div>
-</div><div class="msg"><div class="mi"><em>Set H</em><div class="mt"><strong>Steak &amp; chips (200g)</strong><b>188</b></div><small class="opt">Fried Eggs +20</small></div>
+</div><div class="msg"><div class="mi"><em>Set G</em><div class="mt"><strong>Wagyu beef burger &amp; fries</strong><b>178</b></div></div>
+</div><div class="msg"><div class="mi"><em>Set H</em><div class="mt"><strong>Steak &amp; chips (200g)</strong><b>188</b></div><small class="opt">2 Fried eggs +20</small></div>
 </div></div>
 </div></section>
 <section class="cat" id="desserts"><div class="wrap">
@@ -406,7 +413,8 @@ html.bar-hidden .chips{top:10px}
 <tr><th scope="row">Goose IPA, USA</th><td>65</td><td>80</td><td>44</td></tr>
 <tr><th scope="row">Guinness, Ireland</th><td>72</td><td>88</td><td>48</td></tr>
 </tbody></table></div>
-<div class="msg"><h3 class="msub">Beer bottles</h3><table class="pt"><thead><tr><td></td><th scope="col">Happy hour</th><th scope="col">Regular</th></tr></thead><tbody><tr><th scope="row">Asahi</th><td>50</td><td>65</td></tr>
+<div class="msg"><h3 class="msub">Beer bottles</h3><table class="pt"><thead><tr><td></td><th scope="col">Happy hour</th><th scope="col">Regular</th></tr></thead><tbody><tr><th scope="row">Breer</th><td>45</td><td>45</td></tr>
+<tr><th scope="row">Asahi</th><td>50</td><td>65</td></tr>
 <tr><th scope="row">Beerlao</th><td>50</td><td>65</td></tr>
 <tr><th scope="row">Budweiser</th><td>50</td><td>65</td></tr>
 <tr><th scope="row">Corona</th><td>50</td><td>65</td></tr>
